@@ -1,0 +1,15 @@
+name: Problem
+description: Something does not work
+body:
+  - type: textarea
+    id: what
+    attributes: { label: What happened, description: "What did you do, and what did you expect?" }
+    validations: { required: true }
+  - type: dropdown
+    id: stuck
+    attributes: { label: "Did the trackpad come back when you let go of the key?", options: ["Yes", "No", "It took a moment"] }
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: Version of Palmpost and macOS, placeholder: 0.1.0 on macOS 26.2 }
+    validations: { required: true }
